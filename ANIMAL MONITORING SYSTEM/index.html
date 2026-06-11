@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Animal Husbandry Monitoring</title>
+    <meta name="description" content="Real-time monitoring dashboard for animal health and activity.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="app-container">
+      <header class="header glass">
+        <div class="header-content">
+          <div class="logo">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="logo-icon">
+              <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"></path>
+            </svg>
+            <h1>Livi-Care Dashboard</h1>
+          </div>
+          <div class="status-indicator">
+            <span class="pulse-dot" id="connection-dot"></span>
+            <span id="connection-text">Connecting...</span>
+          </div>
+        </div>
+      </header>
+
+      <main class="dashboard-grid">
+        <!-- Body Temperature -->
+        <div class="card glass">
+          <div class="card-header">
+            <h3>Body Temperature</h3>
+            <span class="icon temp-icon">🌡️</span>
+          </div>
+          <div class="card-value">
+            <span id="temp-val">--</span><span class="unit">°C</span>
+          </div>
+          <div class="card-status" id="temp-status">Waiting for data...</div>
+        </div>
+
+        <!-- Heart Sensor -->
+        <div class="card glass">
+          <div class="card-header">
+            <h3>Heart Rate</h3>
+            <span class="icon heart-icon">❤️</span>
+          </div>
+          <div class="card-value">
+            <span id="heart-val">--</span>
+          </div>
+          <div class="card-status" id="heart-status">Waiting for data...</div>
+        </div>
+
+        <!-- Air Quality / Gas -->
+        <div class="card glass">
+          <div class="card-header">
+            <h3>Air Quality (Gas)</h3>
+            <span class="icon gas-icon">💨</span>
+          </div>
+          <div class="card-value">
+            <span id="gas-val">--</span>
+          </div>
+          <div class="card-status" id="gas-status">Waiting for data...</div>
+        </div>
+
+        <!-- Movement -->
+        <div class="card glass">
+          <div class="card-header">
+            <h3>Movement Status</h3>
+            <span class="icon move-icon">🏃</span>
+          </div>
+          <div class="card-value">
+            <span id="move-val" class="text-value">--</span>
+          </div>
+          <div class="card-status" id="move-status">Waiting for data...</div>
+        </div>
+
+        <!-- Distance -->
+        <div class="card glass">
+          <div class="card-header">
+            <h3>Proximity</h3>
+            <span class="icon dist-icon">📏</span>
+          </div>
+          <div class="card-value">
+            <span id="dist-val">--</span><span class="unit">cm</span>
+          </div>
+          <div class="card-status" id="dist-status">Waiting for data...</div>
+        </div>
+      </main>
+    </div>
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>
